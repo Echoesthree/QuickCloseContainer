@@ -1,0 +1,20 @@
+Quick Close Container
+=====================
+
+A small QoL mod for Escape from Duckov that makes looting smoother.
+
+Press W / A / S / D while a container or your backpack is open to instantly close it and start moving - perfect for sudden ambushes. No more fumbling for Esc or Tab.
+
+Features:
+- Works on world chests, corpses, and your own backpack (disabled in base so W/S page-flipping in base storage keeps working)
+- Triggers only on key press, so holding W while opening won't accidentally close it
+- Original Esc / Tab close behavior fully preserved
+- Native close flow: SFX, input restore, split-dialogue cleanup all work
+- Zero hooks, zero residue - uninstall by deleting the folder
+- No dependencies, negligible performance cost, no log spam
+
+Install: put the QuickCloseContainer folder into Duckov_Data/Mods/ and enable it in the mod list.
+
+Compatible with the Steam version of Escape from Duckov.
+
+Author: Yuxiang & Kanna 🌙
